@@ -1,5 +1,4 @@
-# python-cities-project
-python-Cities-project
+# python-cities
 
 cities = {
     'tokoyo':{
